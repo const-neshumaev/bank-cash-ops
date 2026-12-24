@@ -14,7 +14,7 @@
     "@mantine/hooks": "^7.15.0",
     "@mantine/notifications": "^7.15.0",
     "@tabler/icons-react": "^3.26.0",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "dayjs": "^1.11.13",
     "docx-preview": "^0.4.1",
     "i18next": "^26.4.7",
